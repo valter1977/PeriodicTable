@@ -44,13 +44,19 @@ aside {
   position: fixed; box-sizing: border-box; max-width: 98vw; max-height: 96vh;
   display: flex; flex-direction: column; background: white;
   border: 1px solid black; box-shadow: 4px 5px 8px #0005;
+  border-radius: 8px;
 }
 aside header { background: #006; color: white; padding: .35em 2em; font: bold 1rem Georgia, serif;
-  text-align: center; cursor: move; user-select: none; touch-action: none; }
+  text-align: center; cursor: move; user-select: none; touch-action: none;
+  border-top-left-radius: 8px; border-top-right-radius: 8px;
+}
 aside header button { position: absolute; top: 0; right: 0; width: 1.5em; height: 1.5em;
   color: inherit; background: transparent; border: none; font: 1.25rem Arial; }
 aside section { overflow: auto; padding: .55em; }
-aside footer { padding: 0 .4em .4em; text-align: center; }
+aside footer {
+  padding: 0 .4em .4em; text-align: center;
+  border-bottom-left-radius: 8px; border-bottom-right-radius: 8px;
+}
 aside footer button { margin: 2px; min-width: 4em; }
 aside table { width: 100%; }
 aside th { text-align: right; }

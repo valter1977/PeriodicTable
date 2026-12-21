@@ -29,7 +29,7 @@
     }
 
     function show(event) {
-      const anchor = event.target.closest("button.symbol, .chart [data-tip]");
+      const anchor = event.target.closest("button.symbol, button.tool, .chart [data-tip]");
       if (!anchor) return;
       win.clearTimeout(timer);
       tooltip.textContent = anchor.dataset.element
@@ -69,7 +69,7 @@
     document.documentElement.lang = t.langid;
     document.title = find("#title").textContent = t.maintitle;
     find("nav").innerHTML = tools.map(key =>
-      `<button data-tool="${key}" title="${t[key+"hint"] ?? t[key]}"><img src="icons/${key}.png" alt="">${t[key]}</button>`
+      `<button class="tool" data-tool="${key}" data-element="${t[key+"hint"] ? key+"hint" : key}"><img src="icons/${key}.png" alt="">${t[key]}</button>`
     ).join("");
     find("#languages").innerHTML = Object.keys(languages).map(key =>
       `<button class="bare" data-language="${key}" title="${key}"><img src="lang/${key}.png" alt="${key}"></button>`
