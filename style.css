@@ -1,0 +1,81 @@
+body { font: 1rem Arial, Helvetica, sans-serif; color: black; background: white; }
+button, select, input { font: inherit; }
+button, summary, label, select { cursor: pointer; }
+a, .link { color: blue; text-decoration: none; }
+a:hover, .link:hover { text-decoration: underline; }
+.bare, .link, .symbol, #title { background: transparent; padding: 0; border: 0; }
+.bare img { vertical-align: middle; }
+#title { font: bold 160% Georgia, serif; text-transform: uppercase; letter-spacing: .1em; text-align: left; }
+#tools:not([hidden]) { display: flex; justify-content: space-between; flex-wrap: wrap; margin: 3px 0; }
+nav { display: flex; flex-wrap: wrap; gap: 4px; }
+nav button { border: 1px solid #999; border-radius: 5px; background: linear-gradient(white,#eee); font-weight: bold; padding: 5px; }
+nav button:hover, aside footer button:hover { background: #e4efff; }
+nav img { display: block; margin: 0 auto 2px; }
+#languages img { border: 1px solid; margin-left: 5px; }
+main { overflow: auto; padding-bottom: 1em; }
+.cell { text-align: center; vertical-align: top; min-width: 3em; padding: 4px; border: 1px solid black; }
+.cell.selected { outline: 5px solid black; outline-offset: -5px; }
+.symbol, .lanthanides, .actinides { font: bold 160% Georgia, serif; text-align: center; color: inherit; }
+.symbol { padding: 0 3px; border-radius: 4px; }
+.symbol:hover, .period, .group { color: white; background: black; }
+.dialog-tooltip {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: max-content;
+  max-width: min(25em, 100vw);
+  box-sizing: border-box;
+  padding: 1px 4px;
+  background: #ffff99;
+  color: black;
+  border: 1px solid black;
+  border-radius: 3px;
+}
+.cell div { white-space: nowrap; font-size: 85%; }
+.period { padding: 0 5px; }
+.group { vertical-align: bottom; }
+.filling, .block { font-size: 120%; white-space: nowrap; }
+.filling:first-child { text-align: right; }
+.filling:last-child { text-align: left; }
+#info { text-align: center; vertical-align: top; }
+.scale { display: flex; align-items: center; gap: .5em; margin: 6px; white-space: nowrap; }
+.scale i { flex: 1; height: 1em; }
+aside {
+  position: fixed; box-sizing: border-box; max-width: 98vw; max-height: 96vh;
+  display: flex; flex-direction: column; background: white;
+  border: 1px solid black; box-shadow: 4px 5px 8px #0005;
+}
+aside header { background: #006; color: white; padding: .35em 2em; font: bold 1rem Georgia, serif;
+  text-align: center; cursor: move; user-select: none; touch-action: none; }
+aside header button { position: absolute; top: 0; right: 0; width: 1.5em; height: 1.5em;
+  color: inherit; background: transparent; border: none; font: 1.25rem Arial; }
+aside section { overflow: auto; padding: .55em; }
+aside footer { padding: 0 .4em .4em; text-align: center; }
+aside footer button { margin: 2px; min-width: 4em; }
+aside table { width: 100%; }
+aside th { text-align: right; }
+aside td, aside th { padding: .2em; vertical-align: top; }
+aside tr:nth-child(odd), .listing tbody tr:nth-child(even) { background: #eee; }
+[data-kind="element"] { width: 40em; max-height: min(30em,95vh); }
+[data-kind="info"] { width: 35em; line-height: 1.4; overflow-wrap: anywhere; }
+[data-kind="layout"] section div { text-align: center; padding: .6em; }
+[data-kind="layout"] button { margin: 0 .5em; }
+[data-kind="colormap"] label, aside section > strong { display: block; margin: .25em; }
+[data-kind="output"] { width: 65em; }
+.crystal { max-width: 100%; }
+.list { max-height: 34vh; min-width: min(20em,84vw); overflow: auto; border: 1px solid #aaa; margin-bottom: .5em; }
+.list > div, details div { display: flex; align-items: center; justify-content: space-between; padding: .15em .4em; gap: .5em; }
+.list label { flex: 1; }
+.list div:hover { background: #edf4ff; }
+summary { font-weight: bold; padding: .25em; background: #eee; }
+.field { display: flex; justify-content: space-between; gap: 1em; margin: .3em; align-items: center; }
+.field input, .field select { min-width: 0; max-width: 55vw; }
+.listing { border-collapse: collapse; }
+.listing th, .listing td { text-align: left; padding: .5em; }
+.listing th { position: sticky; top: 0; background: #eee; }
+.chart { text-align: center; min-width: 580px; }
+.chart span { margin: .4em; display: inline-block; }
+.chart svg { display: block; width: 100%; max-height: 80vh; }
+.chart [data-tip]:hover, .chart [data-tip]:focus { stroke: black; stroke-width: 2; }
+.grid path { stroke: #ccd1da; }
+.grid text { font-size: 14px; }
