@@ -121,7 +121,7 @@
     if (mapped) {
       const stops = ticks(0,1,50).map(x => color(map,x)).join(",");
       const end = s => `${display(key,s)} (${s})`;
-      info.insertAdjacentHTML("beforeend",`<div class="scale">${end(range.low)}<i style="background:linear-gradient(to right,${stops})"></i>${end(range.high)}</div>`);
+      info.insertAdjacentHTML("beforeend",`<div class="scale">${"<span>"}${end(range.low)}${"</span>"}<i style="background:linear-gradient(to right,${stops})"></i>${end(range.high)}</div>`);
     }
   }
 

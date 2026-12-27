@@ -33,11 +33,11 @@ main { overflow: auto; padding-bottom: 1em; }
 }
 .cell div { white-space: nowrap; font-size: 85%; }
 .period { padding: 0 5px; }
-.group { vertical-align: bottom; }
-.filling, .block { font-size: 120%; white-space: nowrap; }
+.group { vertical-align: bottom; padding: 5px; }
+.filling { font-size: 120%; white-space: nowrap; padding: 5px; }
 .filling:first-child { text-align: right; }
 .filling:last-child { text-align: left; }
-#info { text-align: center; vertical-align: top; }
+#info { text-align: center; vertical-align: top; padding-top: 5px; }
 .scale { display: flex; align-items: center; gap: .5em; margin: 6px; white-space: nowrap; }
 .scale i { flex: 1; height: 1em; }
 aside {
